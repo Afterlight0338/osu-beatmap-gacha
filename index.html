@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#ff66aa" />
+    <meta name="description" content="osu! Beatmap Gacha - A browser-based collectible card gacha game for osu! beatmaps. Pull rare maps, build your collection, and discover classic songs." />
+    
+    <!-- Open Graph / Meta -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="osu! Beatmap Gacha" />
+    <meta property="og:description" content="Collect legendary osu! beatmaps in this sleek, browser-based gacha game." />
+    <meta property="og:image" content="https://assets.ppy.sh/beatmaps/39804/covers/card.jpg" />
+
+    <!-- Shared vivlos.dev tokens + Torus Pro / Maple Mono -->
+    <link rel="stylesheet" href="https://vivlos.dev/assets/vivlos-base.css?v=1" />
+
+    <script>
+      /* Same motion switch as vivlos.dev: a saved choice, else the OS reduced-motion setting. */
+      (function () {
+        var m = null;
+        try { m = localStorage.getItem('vivlos-motion'); } catch (e) {}
+        document.documentElement.dataset.motion = m ? m : (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on');
+      })();
+    </script>
+
+    <title>osu! Beatmap Gacha</title>
+  </head>
+  <body class="min-h-screen antialiased overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

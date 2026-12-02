@@ -1,0 +1,26 @@
+{
+  "version": "7.0.0",
+  "totalSets": 38696,
+  "totalMaps": 38696,
+  "timestamp": "2026-08-26T11:50:19.109Z",
+  "lastUpdated": "2026-08-26T11:50:19.109Z",
+  "source": "osu! official API v2 (1-Song-1-Card Multi-Factor Engine)",
+  "poolComposition": {
+    "uniqueSongs": 38696,
+    "rankedSongs": 36757,
+    "lovedSongs": 1278,
+    "graveyardLandmarks": 659
+  },
+  "rarityDistribution": {
+    "GOAT": 25,
+    "Divine": 75,
+    "Celestial": 150,
+    "Mythic": 350,
+    "Legendary": 800,
+    "Epic": 2600,
+    "Rare": 6000,
+    "Uncommon+": 8000,
+    "Uncommon": 9000,
+    "Common": 11696
+  }
+}
